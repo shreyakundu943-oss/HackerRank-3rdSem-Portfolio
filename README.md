@@ -8,7 +8,7 @@
 ## Profiles
 
 - **GitHub:** https://github.com/shreyakundu943-oss
-- **HackerRank:** YOUR_HACKERRANK_PROFILE_LINK
+- **HackerRank:**https://www.hackerrank.com/profile/shreya_kundu8899
 
 ## Problem Solutions
 
